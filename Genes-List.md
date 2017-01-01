@@ -1,4 +1,3 @@
-# Genes List
 - Dragons Breath
 - Grass Eater
 - Ender Dragons Health
