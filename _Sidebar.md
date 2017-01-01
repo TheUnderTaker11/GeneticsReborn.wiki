@@ -1,5 +1,5 @@
 # Genetics Reborn
-* [Home][home][pizza]
+* [Home][home][pizza][pizza]
 * [GenesList][GenesList]
 
 [home]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki
