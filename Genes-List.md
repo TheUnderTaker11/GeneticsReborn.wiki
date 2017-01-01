@@ -1,22 +1,22 @@
 - Dragons Breath
-- Grass Eater
-- Ender Dragons Health
-- Fire Resistance
+- Eat Grass
+- Ender Dragon's Health
+- Fire Proof
 - Flight
-- Milky?
-- Saturation
+- Milky
+- More Hearts
 - Night Vision
 - No Fall Damage
-- Poison Resistance
+- Poison Immunity
 - Inventory saver
-- Scare off those creepers
-- Ghast Fireball shooter
-- Slime Bounce?
+- Scare creepers
+- Shoot fireballs
+- Slimy
 - Speed
 - Teleport
 - Water Breathing
 - Wooly
-- Wither
+- Wither hit
 - Wither resistance
 
 
