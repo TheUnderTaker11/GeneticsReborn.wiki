@@ -1,8 +1,6 @@
-# Genetics Rebord
+# Genetics Reborn
 * [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [GenesList][GenesList]
 
 [home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[techdocs]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Genes-List
