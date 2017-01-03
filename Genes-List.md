@@ -1,7 +1,7 @@
 ## Vanilla Genes
-- Dragons Breath
-- Eat Grass
-- Ender Dragon's Health
+- [Dragon's Breath](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Dragons-Breath-Gene)
+- [Eat Grass](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Eat-Grass)
+- [Ender Dragon's Health](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Ender-Dragons-Health)
 - Fire Proof
 - Flight
 - Milky
