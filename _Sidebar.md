@@ -1,6 +1,8 @@
 # Genetics Reborn
 * [Home][home]
-* [Genes List][Genes List]
+  * [Getting Started][GettingStarted]
+* [Genes List][GenesList]
 
 [home]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki
-[Genes List]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Genes-List
+[GenesList]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Genes-List
+[GettingStarted]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki
