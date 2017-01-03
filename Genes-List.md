@@ -4,7 +4,7 @@
 - [Ender Dragon's Health](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Ender-Dragons-Health)
 - Fire Proof
 - Flight
-- Milky
+- [Milky](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Milky)
 - More Hearts
 - Night Vision
 - No Fall Damage
