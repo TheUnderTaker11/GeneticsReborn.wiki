@@ -6,9 +6,12 @@
   * [Scrapers][scrapers]
   * [Glass Syringe][glasssyr]
   * [Dragon Health Crystal][dragonhealthcrystal]
+ * Blocks/Machines
+  * [Cell Analyser][analyser]
 [home]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki
 [GenesList]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Genes-List
 [GettingStarted]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Getting-Started-with-Genetics-Reborn
 [dragonhealthcrystal]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Dragon-Health-Crystal
 [scrapers]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Scrapers
 [glasssyr]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Glass-Syringe
+[analyser]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Cell-Analyser
