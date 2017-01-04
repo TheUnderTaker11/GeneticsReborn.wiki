@@ -9,5 +9,8 @@ This is going to overall be very similar to the original process, but there are 
 
 4. Right click the syringe and boom, you now have that gene! (Some might take a second or two to come into effect.)
 
+## Automation
+You can input from any side besides the bottom, and only output out of the bottom. Input/Output works with any mods that add item pipes, or you could just use vanilla hoppers.
+
 ## Cloning Entities
 WIP
