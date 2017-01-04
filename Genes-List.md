@@ -9,7 +9,7 @@
 - [Night Vision](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Night-Vision)
 - [No Fall Damage](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/No-Fall-Damage)
 - [Poison Immunity](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Poison-Immunity)
-- Inventory saver
+- Keep Inventory
 - Scare creepers
 - Shoot fireballs
 - Slimy
