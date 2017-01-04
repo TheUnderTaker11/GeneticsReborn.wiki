@@ -9,14 +9,14 @@
 - [Night Vision](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Night-Vision)
 - [No Fall Damage](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/No-Fall-Damage)
 - [Poison Immunity](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Poison-Immunity)
-- Keep Inventory
-- Scare creepers
-- Shoot fireballs
-- Slimy
-- Speed
-- Teleport
-- Water Breathing
-- Wooly
+- [Keep Inventory](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Keep-Inventory)
+- [Scare creepers](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Scare-Creepers)
+- [Shoot fireballs](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Shoot-Fireballs)
+- [Slimy](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Slimy)
+- [Speed](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Speed)
+- [Teleport](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Teleport)
+- [Water Breathing](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Water-Breathing)
+- [Wooly](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Wooly)
 - Wither hit
 - Wither resistance
 
