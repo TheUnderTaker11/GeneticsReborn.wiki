@@ -18,8 +18,8 @@
 - [Teleport](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Teleport)
 - [Water Breathing](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Water-Breathing)
 - [Wooly](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Wooly)
-- Wither hit
-- Wither resistance
+- [Wither hit](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Wither-Hit)
+- [Wither resistance](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Wither-Resistance)
 
 ## Modded Genes(Genes gotten from mobs/animals in other mods)
 - WIP
