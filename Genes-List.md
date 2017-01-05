@@ -2,6 +2,7 @@
 - [Dragon's Breath](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Dragons-Breath-Gene)
 - [Eat Grass](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Eat-Grass)
 - [Ender Dragon's Health](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Ender-Dragons-Health)
+- [Emerald Heart](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Emerald-Heart)
 - [Fire Proof](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Fire-Proof)
 - [Flight](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Flight)
 - [Milky](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Milky)
