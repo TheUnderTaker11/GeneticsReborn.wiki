@@ -9,6 +9,7 @@
 * Blocks/Machines
   * [Cell Analyser][analyser]
   * [DNA Extractor][dnaextractor]
+  * [DNA Decrypter][decrypter]
 [home]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki
 [GenesList]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Genes-List
 [GettingStarted]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Getting-Started-with-Genetics-Reborn
@@ -17,3 +18,4 @@
 [glasssyr]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Glass-Syringe
 [analyser]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Cell-Analyser
 [dnaextractor]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/DNA-Extractor
+[decrypter]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/DNA-Decrypter
