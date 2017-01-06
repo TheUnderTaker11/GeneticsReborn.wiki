@@ -5,6 +5,7 @@
 * Items
   * [Scrapers][scrapers]
   * [Glass Syringe][glasssyr]
+  * [Plasmid][plasmid]
   * [Dragon Health Crystal][dragonhealthcrystal]
 * Blocks/Machines
   * [Cell Analyser][analyser]
@@ -19,3 +20,4 @@
 [analyser]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Cell-Analyser
 [dnaextractor]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/DNA-Extractor
 [decrypter]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/DNA-Decrypter
+[plasmid]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Plasmid
