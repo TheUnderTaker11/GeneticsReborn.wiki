@@ -3,14 +3,14 @@ This is going to overall be very similar to the original process, but there are 
 ## Getting Genes
 1. The first thing you want to make is a [Metal Scraper](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Scrapers). This will allow you to scrape mobs and get a chunk of organic matter from them. While you are at it go ahead and make the [Glass Syringe](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Glass-Syringe), this will allow you to take your own blood to be infuse with the genes later.
 
-2. Next you will want to create these machines to process the organic matter: Cell Analyser, DNA Extractor, DNA Decoder, and Plasmid creator. These in order will turn your organic matter into a finished Plasmid.
+2. Next you will want to create these machines to process the organic matter: [Cell Analyser](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Cell-Analyser), [DNA Extractor](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/DNA-Extractor), [DNA Decrypter](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/DNA-Decrypter), and [Plasmid Infuser](). These in order will turn your organic matter into a finished Plasmid.
 
-3. Now that you have a finished plasmid, you will want to make two more machines, the Plasmid Infuser and the Blood Purifier. You will take a syringe with blood in it and stick it in the purifier, after that is finished combine it with the finished plasma in the Plasma Infuser. Then after that Purify the blood one more time and it is ready to be put back into your bloodstream.
+3. Now that you have a finished plasmid, you will want to make two more machines, the Plasmid Injecter and the Blood Purifier. You will take a syringe with blood in it and stick it in the purifier, after that is finished combine it with the finished plasma in the Plasma Injecter. Then after that Purify the blood one more time and it is ready to be put back into your bloodstream.
 
 4. Right click the syringe and boom, you now have that gene! (Some might take a second or two to come into effect.)
 
 ## Automation
-You can input from any side besides the bottom, and only output out of the bottom. Input/Output works with any mods that add item pipes, or you could just use vanilla hoppers.
+Machines can input from any side besides the bottom, and only output out of the bottom. Input/Output works with any mods that add item pipes, or you could just use vanilla hoppers.
 
 ## Cloning Entities
-WIP
+W.I.P.
