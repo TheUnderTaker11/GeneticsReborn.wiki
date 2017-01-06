@@ -4,4 +4,4 @@ This removes any impurities from your blood, since every time you do something w
 Default power use: 20 rf/t
 Max Overclockers: 5
 
-![Blood Purifier](http://imgur.com/Qwjskv4)
+![Blood Purifier](http://imgur.com/Qwjskv4.jpeg)
