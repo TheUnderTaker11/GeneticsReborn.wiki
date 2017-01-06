@@ -1,4 +1,4 @@
-Welcome to the Genetics Reborn wiki, to get started, go to the Getting Started section.
+Welcome to the Genetics Reborn wiki, to get started with this mod, go to the Getting Started section.
 
 This is a mod made from scratched based on the 1.7.10 mod [Advanced Genetics](http://ag.teamdna.de/) by TeamDNA. 
 
@@ -7,4 +7,7 @@ This is a mod made from scratched based on the 1.7.10 mod [Advanced Genetics](ht
 
 If you have any bugs/issues, report them in the [issues](https://github.com/TheUnderTaker11/GeneticsReborn/issues) section of this GitHub.
 
-If you have any questions, comments, suggestions then either message me [on MinecraftForums](http://www.minecraftforum.net/members/TheUnderTaker11) or email me at cabmanbellou@gmail.com. I'll get back to you as soon as I can.
+If you have any questions, comments, suggestions then either message me [on MinecraftForums](http://www.minecraftforum.net/members/TheUnderTaker11) or email me at cabmanbellou@gmail.com. I'll get back to you as soon as I can.    
+
+### Downloads
+MC 1.10.2- No version out yet, working hard to get a good Beta up!
