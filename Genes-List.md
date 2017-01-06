@@ -22,7 +22,7 @@
 - [Wither resistance](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Wither-Resistance)
 
 ## Modded Genes(Genes gotten from mobs/animals in other mods)
-- WIP
+- W.I.P.
 
 
 
