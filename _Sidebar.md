@@ -6,6 +6,7 @@
   * [Scrapers][scrapers]
   * [Glass Syringe][glasssyr]
   * [Plasmid][plasmid]
+  * [Anti Plasmid][antiplasmid]
   * [Dragon Health Crystal][dragonhealthcrystal]
 * Blocks/Machines
   * [Cell Analyser][analyser]
@@ -27,3 +28,4 @@
 [plasmidinfuser]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Plasmid-Infuser
 [bloodcleaner]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Blood-Purifier
 [plasmidinjector]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Plasmid-Injector
+[antiplasmid]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Anti-Plasmid
