@@ -11,6 +11,7 @@
   * [Cell Analyser][analyser]
   * [DNA Extractor][dnaextractor]
   * [DNA Decrypter][decrypter]
+  * [Plasmid Infuser][plasmidinfuser]
 [home]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki
 [GenesList]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Genes-List
 [GettingStarted]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Getting-Started-with-Genetics-Reborn
@@ -21,3 +22,4 @@
 [dnaextractor]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/DNA-Extractor
 [decrypter]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/DNA-Decrypter
 [plasmid]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Plasmid
+[plasmidinfuser]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Plasmid-Infuser
