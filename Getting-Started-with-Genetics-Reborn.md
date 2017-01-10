@@ -13,7 +13,7 @@ This is going to overall be very similar to the original process, but there are 
 Machines can input from any side besides the bottom, and only output out of the bottom. Input/Output works with any mods that add item pipes, or you could just use vanilla hoppers.
 
 ## Removing Genes
-Removing genes is easy, all you do is get a finished plasmid and combine it with an anti plasmid in a crafting grid. Then inject the plasmid into your syringe like you would a normal finished plasmid.
+Removing genes is easy, all you do is get a finished plasmid and combine it with an [Anti Plasmid](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Anti-Plasmid) in a crafting grid. Then inject the plasmid into your syringe like you would a normal finished plasmid.
 
 ## Cloning Entities
 W.I.P.
