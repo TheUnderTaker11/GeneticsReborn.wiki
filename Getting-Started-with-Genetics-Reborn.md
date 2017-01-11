@@ -1,6 +1,7 @@
 This is going to overall be very similar to the original process, but there are a few changes.
 
 ## Getting Genes
+NOTE: You will want powergen from other RF generating mods such as [Ender IO](https://minecraft.curseforge.com/projects/ender-io), [Extra Utilities](https://minecraft.curseforge.com/projects/extra-utilities), [Extreme Reactors](https://minecraft.curseforge.com/projects/extreme-reactors), etc. etc.
 1. The first thing you want to make is a [Metal Scraper](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Scrapers). This will allow you to scrape mobs and get a chunk of organic matter from them. While you are at it go ahead and make the [Glass Syringe](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Glass-Syringe), this will allow you to take your own blood to be infused with the genes later.
 
 2. Next you will want to create these machines to process the organic matter: [Cell Analyser](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Cell-Analyser), [DNA Extractor](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/DNA-Extractor), [DNA Decrypter](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/DNA-Decrypter), and [Plasmid Infuser](). These in order will turn your organic matter into a finished Plasmid.
