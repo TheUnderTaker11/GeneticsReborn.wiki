@@ -10,4 +10,4 @@ If you have any bugs/issues, report them in the [issues](https://github.com/TheU
 If you have any questions, comments, suggestions then either message me [on MinecraftForums](http://www.minecraftforum.net/members/TheUnderTaker11) or email me at cabmanbellou@gmail.com. I'll get back to you as soon as I can.    
 
 ### Downloads
-MC 1.10.2- No version out yet, working hard to get a good Beta up!
+MC 1.10.2- https://minecraft.curseforge.com/projects/genetics-reborn/files
