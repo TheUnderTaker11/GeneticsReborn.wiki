@@ -5,6 +5,7 @@
 * Items
   * [Scrapers][scrapers]
   * [Glass Syringe][glasssyr]
+  * [Metal Syringe][metalsyringe]
   * [Plasmid][plasmid]
   * [Anti Plasmid][antiplasmid]
   * [Dragon Health Crystal][dragonhealthcrystal]
@@ -29,3 +30,4 @@
 [bloodcleaner]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Blood-Purifier
 [plasmidinjector]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Plasmid-Injector
 [antiplasmid]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Anti-Plasmid
+[metalsyringe]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Metal-Syringe
