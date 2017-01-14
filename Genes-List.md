@@ -16,7 +16,7 @@ Genes with a * can be  given to other entities besides the player.
 - [Resistance](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Resistance)*
 - [Scare creepers](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Scare-Creepers)
 - [Shoot fireballs](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Shoot-Fireballs)
-- [Slimy](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Slimy)*
+- [Slimy](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Slimy)
 - [Speed](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Speed)*
 - [Teleport](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Teleport)
 - [Water Breathing](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Water-Breathing)*
