@@ -10,6 +10,9 @@ This is going to overall be very similar to the original process, but there are 
 
 4. Right click the syringe and boom, you now have that gene! (Some might take a second or two to come into effect.)
 
+## Giving other things genes
+To give other things genes is simple, left click with the [Metal Syringe](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Metal-Syringe) to draw an animals blood, inject the finished plasmid into that syringe, and shift left click to put the blood back in that animal.
+
 ## Automation
 Machines can input from any side besides the bottom, and only output out of the bottom. Input/Output works with any mods that add item pipes, or you could just use vanilla hoppers.
 
