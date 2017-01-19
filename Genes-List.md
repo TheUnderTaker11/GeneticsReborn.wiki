@@ -25,6 +25,7 @@ Genes with a * can be  given to other entities besides the player.(v0.14 and lat
 - [Wooly](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Wooly)*
 - [Wither hit](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Wither-Hit)
 - [Wither resistance](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Wither-Resistance)*
+- XP Attraction Field
 
 ## Modded Genes(Genes gotten from mobs/animals in other mods)
 - W.I.P.
