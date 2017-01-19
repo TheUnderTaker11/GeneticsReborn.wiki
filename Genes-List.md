@@ -4,10 +4,12 @@ Genes with a * can be  given to other entities besides the player.(v0.14 and lat
 - [Eat Grass](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Eat-Grass)
 - [Emerald Heart](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Emerald-Heart)
 - [Ender Dragon's Health](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Ender-Dragons-Health)
+- Explosive Exit*
 - [Fire Proof](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Fire-Proof)*
 - [Flight](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Flight)
 - [Jump Boost](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Jump-Boost)*
 - [Keep Inventory](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Keep-Inventory)
+- Item Attraction Field
 - [Milky](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Milky)*
 - [More Hearts](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/More-Hearts)*
 - [Night Vision](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Night-Vision)
