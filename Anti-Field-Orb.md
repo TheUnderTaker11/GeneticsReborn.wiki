@@ -1,0 +1,1 @@
+If this orb is in your inventory it will disable both of the field genes.([Item Attraction Field](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Item-Attraction-Field) and [XP Attraction Field](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/XP-Attraction-Field))
