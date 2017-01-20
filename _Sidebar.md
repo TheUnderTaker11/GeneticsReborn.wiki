@@ -9,6 +9,7 @@
   * [Plasmid][plasmid]
   * [Anti Plasmid][antiplasmid]
   * [Dragon Health Crystal][dragonhealthcrystal]
+  * [Anti Field Orb][antifieldorb]
 * Blocks/Machines
   * [Cell Analyser][analyser]
   * [DNA Extractor][dnaextractor]
@@ -31,3 +32,4 @@
 [plasmidinjector]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Plasmid-Injector
 [antiplasmid]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Anti-Plasmid
 [metalsyringe]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Metal-Syringe
+[antifieldorb]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Anti-Field-Orb
