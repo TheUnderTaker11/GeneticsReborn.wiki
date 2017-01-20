@@ -1,5 +1,5 @@
 ## Vanilla Genes
-Genes with a * can be  given to other entities besides the player.(v0.14 and later)
+Genes with a * can be  given to other entities besides the player.
 - [Dragon's Breath](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Dragons-Breath-Gene)
 - [Eat Grass](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Eat-Grass)
 - [Emerald Heart](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Emerald-Heart)
