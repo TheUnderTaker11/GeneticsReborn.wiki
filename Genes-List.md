@@ -4,12 +4,12 @@ Genes with a * can be  given to other entities besides the player.
 - [Eat Grass](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Eat-Grass)
 - [Emerald Heart](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Emerald-Heart)
 - [Ender Dragon's Health](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Ender-Dragons-Health)
-- Explosive Exit*
+- [Explosive Exit](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Explosive-Exit)*
 - [Fire Proof](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Fire-Proof)*
 - [Flight](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Flight)
 - [Jump Boost](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Jump-Boost)*
 - [Keep Inventory](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Keep-Inventory)
-- Item Attraction Field
+- [Item Attraction Field](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Item-Attraction-Field)
 - [Milky](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Milky)*
 - [More Hearts](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/More-Hearts)*
 - [Night Vision](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Night-Vision)
@@ -25,7 +25,7 @@ Genes with a * can be  given to other entities besides the player.
 - [Wooly](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Wooly)*
 - [Wither hit](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Wither-Hit)
 - [Wither resistance](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Wither-Resistance)*
-- XP Attraction Field
+- [XP Attraction Field](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/XP-Attraction-Field)
 
 ## Modded Genes(Genes gotten from mobs/animals in other mods)
 - W.I.P.
