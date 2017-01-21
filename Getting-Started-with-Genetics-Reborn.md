@@ -11,7 +11,8 @@ This is going to overall be very similar to the original process, but there are 
 4. Right click the syringe and boom, you now have that gene! (Some might take a second or two to come into effect.)
 
 ## Giving other things genes
-**Warning, this will use more server/CPU resources when it is enabled in the config. This can't be helped due to the nature of giving genes to every entity loaded in the world.**
+**Warning, this will use more server/CPU resources when it is enabled in the config. This can't be helped due to the nature of giving genes to every entity loaded in the world.**    
+
 To give other things genes is simple, left click with the [Metal Syringe](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Metal-Syringe) to draw an animals blood, inject the finished plasmid into that syringe, and shift left click to put the blood back in that animal.
 
 ## Automation
