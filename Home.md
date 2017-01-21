@@ -4,6 +4,7 @@ This is a mod made from scratched based on the 1.7.10 mod [Advanced Genetics](ht
 
 ### Any recipes for basic machines/items will be in JEI, the only "recipes" you will find in this wiki is what you use each of the machine blocks for.
 
+### If you disable giving genes to other mobs it will increase performance. The nature of how that gene works makes it use more resources, so that can't be helped without disabling it alltogether.
 
 If you have any bugs/issues, report them in the [issues](https://github.com/TheUnderTaker11/GeneticsReborn/issues) section of this GitHub.
 
