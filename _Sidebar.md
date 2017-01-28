@@ -17,6 +17,7 @@
   * [Plasmid Infuser][plasmidinfuser]
   * [Blood Purifier][bloodcleaner]
   * [Plasmid Injector][plasmidinjector]
+  * [Cloning Machine][cloner]
   * [Anti Field Block][antifield]
 [home]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki
 [GenesList]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Genes-List
@@ -35,3 +36,4 @@
 [metalsyringe]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Metal-Syringe
 [antifieldorb]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Anti-Field-Orb
 [antifield]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Anti-Field-Block
+[cloner]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Cloning-Machine
