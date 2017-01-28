@@ -22,4 +22,4 @@ Machines can input from any side besides the bottom, and only output out of the 
 Removing genes is easy, all you do is get a finished plasmid and combine it with an [Anti Plasmid](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Anti-Plasmid) in a crafting grid. Then inject the plasmid into your syringe like you would a normal finished plasmid.
 
 ## Cloning Entities
-W.I.P.
+Cloning entities is simple, just scrape an entity with the [Advanced Scraper](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Scrapers) and put that organic matter in the cloning machine. It will turn it back into the more basic organic matter and will spawn the mob above the machine.
