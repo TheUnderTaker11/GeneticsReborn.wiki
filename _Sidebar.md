@@ -1,6 +1,7 @@
 # Genetics Reborn
 * [Home][home]
   * [Getting Started][GettingStarted]
+  * [Cloning][cloning]
 * [Genes List][GenesList]
 * Items
   * [Scrapers][scrapers]
@@ -37,3 +38,4 @@
 [antifieldorb]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Anti-Field-Orb
 [antifield]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Anti-Field-Block
 [cloner]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Cloning-Machine
+[cloning]: https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Cloning
