@@ -1,0 +1,2 @@
+# Cloning
+For now cloning is super easy. All you do is craft the Cloning Machine and the Advanced Scraper. Scrape a mob and stick its organic matter in the cloning machine and boom, it will use RF to make a clone of that mob above the machine.
