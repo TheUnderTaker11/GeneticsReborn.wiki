@@ -29,7 +29,7 @@ Genes with a * can be  given to other entities besides the player. (If you are h
 - [XP Attraction Field](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/XP-Attraction-Field)
 
 ## Modded Genes(Genes gotten from mobs/animals in other mods)
-- W.I.P.
+- No new genes added yet. Suggestions are welcome! Any existing genes gotten from modded mobs can be found on their respective gene pages.
 
 
 
