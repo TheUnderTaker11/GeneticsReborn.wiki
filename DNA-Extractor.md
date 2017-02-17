@@ -4,4 +4,4 @@ Extracts one intact helix from the cell, the gene type on that helix is still un
 Default power use: 20rf/t   
 Max overclockers: 5
 
-![DNAExtractor](http://imgur.com/ni3qNOR.jpeg)
+![DNAExtractor](http://imgur.com/bxG3X1b.jpeg)
