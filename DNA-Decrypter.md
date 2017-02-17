@@ -4,4 +4,4 @@ This will decode the DNA Helix you put it and find out what gene is on it. The n
 Default power use: 20rf/t   
 Max Overclockers: 5
 
-![DNADecrypter](http://imgur.com/6GHsViH.jpeg)
+![DNADecrypter](http://imgur.com/8u9Skp4.jpeg)
