@@ -4,4 +4,4 @@ This block is used to infuse genes onto a [Plasmid](https://github.com/TheUnderT
 Default power use: 20rf/t    
 Max Overclockers: 10
 
-![Plasmid Infuser](http://imgur.com/n7ejagi.jpeg)
+![Plasmid Infuser](http://imgur.com/9Os13Fc.jpeg)
