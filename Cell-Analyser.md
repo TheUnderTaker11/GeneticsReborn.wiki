@@ -4,4 +4,4 @@ This block will automatically analyse any organic matter you put in and find an 
 Default power use: 20rf/t  
 Max Overclockers: 10 
 
-![Cell Analyser](http://imgur.com/6JsH3Zg.jpg)
+![Cell Analyser](http://imgur.com/EHXCzhV.jpg)
