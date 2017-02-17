@@ -4,4 +4,4 @@ This block will inject and a plasmid into a syringe full of purified blood and w
 Default Power Use: 20rf/t   
 Max Overclockers: 10
 
-![Plasmid injector](http://imgur.com/lLQPqWK.jpeg)
+![Plasmid injector](http://imgur.com/UBZlkZX.jpeg)
