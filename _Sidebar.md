@@ -12,6 +12,7 @@
   * [Dragon Health Crystal](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Dragon-Health-Crystal)
   * [Anti Field Orb](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Anti-Field-Orb)
 * Blocks/Machines
+  * [Coal Generator](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Coal-Generator)
   * [Cell Analyser](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Cell-Analyser)
   * [DNA Extractor](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/DNA-Extractor)
   * [DNA Decrypter](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/DNA-Decrypter)
