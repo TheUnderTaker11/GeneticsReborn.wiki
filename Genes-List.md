@@ -20,7 +20,6 @@ Genes with a * can be  given to other entities besides the player. (If you are h
 - [Shoot fireballs](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Shoot-Fireballs)
 - [Slimy](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Slimy)
 - [Speed](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Speed)*
-- [Strength](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Strength)*
 - [Teleport](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Teleport)
 - [Water Breathing](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Water-Breathing)*
 - [Wooly](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Wooly)*
@@ -30,7 +29,7 @@ Genes with a * can be  given to other entities besides the player. (If you are h
 
 ## Modded Genes(Genes gotten from mobs/animals in other mods)
 - [Photosynthesis](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Photosynthesis)
-
+- [Strength](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Strength)*
 
 
 
