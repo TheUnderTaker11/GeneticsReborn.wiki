@@ -10,6 +10,7 @@ Genes with a * can be  given to other entities besides the player. (If you are h
 - [Jump Boost](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Jump-Boost)*
 - [Keep Inventory](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Keep-Inventory)
 - [Item Attraction Field](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Item-Attraction-Field)
+- [Infinity](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Infinity)
 - [Milky](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Milky)*
 - [More Hearts](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/More-Hearts)*
 - [Night Vision](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Night-Vision)
@@ -20,6 +21,7 @@ Genes with a * can be  given to other entities besides the player. (If you are h
 - [Shoot fireballs](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Shoot-Fireballs)
 - [Slimy](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Slimy)
 - [Speed](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Speed)*
+- [Step Assist](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Step-Assist)
 - [Strength](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Strength)*
 - [Teleport](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Teleport)
 - [Water Breathing](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Water-Breathing)*
@@ -27,6 +29,7 @@ Genes with a * can be  given to other entities besides the player. (If you are h
 - [Wither hit](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Wither-Hit)
 - [Wither resistance](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Wither-Resistance)*
 - [XP Attraction Field](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/XP-Attraction-Field)
+
 
 ## Modded Genes(Genes gotten from mobs/animals in other mods)
 - [Photosynthesis](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Photosynthesis)
