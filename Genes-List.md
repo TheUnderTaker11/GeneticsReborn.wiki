@@ -1,5 +1,6 @@
 ## Vanilla Genes
 Genes with a * can be  given to other entities besides the player. (If you are having TPS problems it is suggested to disable that in the config, since having it enabled can use more resources due to its nature.)
+- [Bioluminescence](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Bioluminescence)
 - [Dragon's Breath](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Dragons-Breath-Gene)
 - [Eat Grass](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Eat-Grass)
 - [Emerald Heart](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Emerald-Heart)
