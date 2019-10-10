@@ -2,6 +2,7 @@
 * [Home](https://github.com/TheUnderTaker11/GeneticsReborn/wiki)
   * [Getting Started](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Getting-Started-with-Genetics-Reborn)
   * [Cloning](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Cloning)
+  * [Hard Mode](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Hard-Mode)
 * [Genes List](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Genes-List)
 * Items
   * [Scrapers](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Scrapers)
