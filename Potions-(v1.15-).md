@@ -10,6 +10,16 @@ Potion rules:
 - Combining cell with a potion of cell growth/mutation, a cell, and another item will create a cell with a high chance to give you a specific gene, this can reduce a lot of grind, grant you a gene that normally would be from a mod, or grant you an overpowered version of a gene. See list below. 
 - Combining a DNA helix of a specific gene with two Viral Agents will give you 4 virus bottles that will create a powerful negative splash effect based on the original gene, these effects do not wear off until the entity dies. See list below.
 
+## New Genes
+The follow new genes/traits are being added to support the potion update.  Most are stronger versions of existing genes.
+- Lay Eggs: Player will drop eggs every 2-4 minutes
+- Resistance I: Current resistance gene will drop to I, with Resistance II being done via potions
+- Regeneration I/II: Like the Potion of the same name
+- Speed II/III: Same as existing Speed I, but more
+- Meaty I/II: Meaty I allows a player to be sheared for pork chops, Meaty II causes player to drop cookie pork chops
+- Invisibility: Like potion
+- More Hearts II: Adds 20 hearts, instead of 10
+
 ## Base Potions 
 - Sugar + Basic Gene Helix + Redstone = Potion of Cell Growth x 6
 - Potion of Cell Growth + Fermented Spider Eye + Mundane Potion	= Potion of Mutation x 4 
