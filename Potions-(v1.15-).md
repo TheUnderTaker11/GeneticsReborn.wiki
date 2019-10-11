@@ -5,6 +5,8 @@ Starting in v1.15 potions are introduced to alter the mechanics of the mod.
 - Bottle of Viral Agents: Tier II potion, used as a base splash potion for the negative effects to be transferred to mobs (and players if set in config)
 - Cure potion: Crafted with Viral Agents, this potion does two things: a) converts zombie villagers to normal villagers instantly b) removes all viral agents (negative effects) from players
 
+BONUS: An achievement path will be added to the mod as well...
+
 Potion rules:
 - Combining any cell with two potions of cell growth will create more (6-ish) of that type of cell.
 - Combining cell with a potion of cell growth/mutation, a cell, and another item will create a cell with a high chance to give you a specific gene, this can reduce a lot of grind, grant you a gene that normally would be from a mod, or grant you an overpowered version of a gene. See list below. 
