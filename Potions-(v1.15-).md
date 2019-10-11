@@ -1,6 +1,6 @@
 Starting in v1.15 potions are introduced to alter the mechanics of the mod.
 
-- Potion of Cell Growth: Tier I potion, used as a base potion for this mod
+- Potion of Cell Growth: Tier I potion, used as a base potion for this mod it will by default generate more cells for the player
 - Potion of Mutation: Tier II potion, used as a base potion for changing one cell to another, or to get a overpowered version of a gene.
 - Bottle of Viral Agents: Tier II potion, used as a base splash potion for the negative effects to be transferred to mobs (and players if set in config)
 - Cure potion: Crafted with Viral Agents, this potion does two things: a) converts zombie villagers to normal villagers instantly b) removes all viral agents (negative effects) from players
@@ -13,7 +13,7 @@ Potion rules:
 - Combining a DNA helix of a specific gene with two Viral Agents will give you 4 virus bottles that will create a powerful negative splash effect based on the original gene, these effects do not wear off until the entity dies. See list below.
 
 ## New Genes
-The follow new genes/traits are being added to support the potion update.  Most are stronger versions of existing genes.
+The following new genes/traits are being added to support the potion update.  Most are stronger versions of existing genes.
 - Lay Eggs: Player will drop eggs every 2-4 minutes
 - Resistance I: Current resistance gene will drop to I, with Resistance II being done via potions
 - Regeneration I/II: Like the Potion of the same name
