@@ -74,5 +74,5 @@ All outputs are splash potions x 4
 
 ## Cure potion 
 Output is regular potion x 2
-2x Bottle of Viral Agents + Emerald Heart Helix = Cure
+- 2x Bottle of Viral Agents + Emerald Heart Helix = Cure
 
