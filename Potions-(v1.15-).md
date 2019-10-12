@@ -38,7 +38,7 @@ The following new genes/traits are being added to support the potion update.  Mo
 
 ## Basic Potions 
 - Mundane Potion + Sugar = Substrate
-- Substrate + Basic Gene Helix = Potion of Cell Growth x 2
+- Substrate + Basic Gene Helix = Potion of Cell Growth
 - Potion of Cell Growth + Fermented Spider Eye = Potion of Mutation
 - Potion of Mutation + Chorus Fruit = Bottle of Viral Agents
 
@@ -50,13 +50,13 @@ Formulas used with a Potion of Cell Growth (PCG). These can be performed at a br
 - PCG + Any Cell = Potion of Cell Growth(That Cell Type)
 - PCG(Blaze/magma cell) + Glowstone Dust = 50% Bioluminescence
 - PCG(Villager/Shulker cell) + Emerald = 50% Keep Inventory
-- PCG(Rabbit cell) + Redstone = 50% Speed
-- PCG(Iron Golem cell) + Apple = 50% More hearts
+- PCG(Rabbit cell) + Redstone = 75% Speed
+- PCG(Iron Golem cell) + Apple = 75% More hearts
 - PCG(Chicken cell) + Egg = 75% Lay Egg
 - PCG(Pig cell) + Pork Chop = 75% Meaty
-- PCG(Enderman cell) + Ender Pearl = 50% Teleport
+- PCG(Enderman cell) + Ender Pearl = 75% Teleport
 - PCG(Enderman cell) + Iron Ingot = 50% Item Magnet
-- PCG(Enderman cell) + Golden Apple = 50% More hearts
+- PCG(Enderman cell) + Golden Apple = 75% More hearts
 - PCG(Slime cell) + Glowstone Dust = 50% Photosynthesis
 
 ## Cell Mutation List
