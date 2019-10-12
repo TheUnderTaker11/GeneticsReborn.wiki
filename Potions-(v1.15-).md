@@ -60,7 +60,7 @@ Formulas used with a Potion of Cell Growth (PCG). These can be performed at a br
 - PCG + Slime cell + Glowstone Dust = 50% chance for Photosynthesis
 
 ## Cell Mutation List
-Formulas used with a Potion of Cell Growth (PCM).  All outputs are new cells. Failure in the DNA Decrypter generates a Mutated Basic Gene unless noted. Combining any of theses cells with a potion of cell growth will revert them to regular cells.  Output percentages assume incubator on low-temp with no overclockers.  Success with brewing stand or high-temp incubator is 3%. Adding overclockers (max 2) will reduce the success chance by 13% for each overclocker unless a chorus fruit is supplied during incubation.
+Formulas used with a Potion of Cell Mutation (PCM).  All outputs are new cells. Failure in the DNA Decrypter generates a Mutated Basic Gene unless noted. Combining any of theses cells with a potion of cell growth will revert them to regular cells.  Output percentages assume incubator on low-temp with no overclockers.  Success with brewing stand or high-temp incubator is 3%. Adding overclockers (max 2) will reduce the success chance by 13% for each overclocker unless a chorus fruit is supplied during incubation.
 
 - PCM + Bat cell + Feather = 75% Flight
 - PCM + Skeleton cell + Coal = 100% Wither Skeleton Cell
