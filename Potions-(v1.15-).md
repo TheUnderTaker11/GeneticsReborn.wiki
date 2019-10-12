@@ -45,8 +45,8 @@ The following new genes/traits are being added to support the potion update.  Mo
 ## Cell Growth List
 Formulas used with a Potion of Cell Growth (PCG). These can be performed at a brewing stand or incubator without penalty.  All outputs are new cells with a high chance of success when placed in the DNA Decrypter. Failure in the DNA Decrypter generates a Basic Gene. Combining any of theses cells with a potion of cell growth will revert them to regular cells. 
 
-- Substrate + Any Cell = 5 of same cell (Brewing stand)
-- Substrate + Any Cell = 64 of same cell (low-temp incubator)
+- Substrate + Any Cell = 2 of same cell (Brewing stand)
+- Substrate + Any Cell = 21 of same cell (low-temp incubator)
 - PCG + Any Cell = Potion of Cell Growth(That Cell Type)
 - PCG(Blaze/magma cell) + Glowstone Dust = 50% Bioluminescence
 - PCG(Villager/Shulker cell) + Emerald = 50% Keep Inventory
