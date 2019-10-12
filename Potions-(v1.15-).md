@@ -92,14 +92,17 @@ Made with Bottles of Viral Agents (BVA). All outputs are splash potions
 - BVA + Speed/Flight Helix = Slowness IV
 - BVA + Emerald Heart Helix = Convert Villagers to Zombie
 - BVA + Scare Creeper Helix = Instant Death to Creepers (Green Death)
-- BVA + Resistance Helix = Instant Death to Golems (White Death)
-- BVA + Dragon Breath Helix = Instant Death to ALL (Black Death) (including players in creative)
+- BVA + Scare Zombie/Skeleton Helix = Instant Death to Undead(Un-Death)
+- BVA + Resistance Helix = Instant Death to Passive Mobs (White Death)
+- BVA + Resistance II Helix = Instant Death to Hostile Mobs (White Death)
+- BVA + Dragon Breath Helix = Instant Death to ALL (Black Death) 
 
 ## Cure potion 
 Output is regular potion
 - VBA + Emerald Heart Helix = Cure
 
 ## Fun Facts
+- The Black Death has a HUGH range, and will kill players, even those in creative mode
 - Using a Cure potion on a Zombie Villager with instantly cure it
 - Throwing a PCG on grass/dirt or crops works like super-bone-meal
 - throwing a PCM on grass will create Cursed Earth if the Extra Utilities mod is found
