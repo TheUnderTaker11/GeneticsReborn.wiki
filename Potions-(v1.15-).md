@@ -107,3 +107,5 @@ Output is regular potion
 - Throwing a PCG on grass/dirt or crops works like super-bone-meal
 - throwing a PCM on grass will create Cursed Earth if the Extra Utilities mod is found
 - An achievement path has been added to the mod
+- Virus Potions will stack.  
+- Placing any splash potion in a crafting table will create a stackable version
