@@ -1,6 +1,4 @@
-Starting in v1.15 potions are introduced to alter the mechanics of the mod.
-
-BONUS: An achievement path will be added to the mod as well...
+Starting in v1.15 potions are introduced to add an extra layer of OP-ness to the mod, and an extra layer of grinding...
 
 ## Potion Basics
 - All combinations are preformed in a Brewing Stand or the new Incubator.
@@ -99,3 +97,4 @@ Output is regular potion x 2
 - Using a Cure potion on a Zombie Villager with instantly cure it
 - Throwing a PCG on grass/dirt or crops works like super-bone-meal
 - throwing a PCM on grass will create Cursed Earth if the Extra Utilities mod is found
+- An achievement path has been added to the mod
