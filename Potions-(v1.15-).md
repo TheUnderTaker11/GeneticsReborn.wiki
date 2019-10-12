@@ -44,7 +44,7 @@ The following new genes/traits are being added to support the potion update.  Mo
 - Potion of Cell Growth + Potion of Mutation + Chorus Fruit = Bottle of Viral Agents x 2
 
 ## Cell Growth List
-Formulas used with a Potion of Cell Growth (PCG). These can be performed at a brewing stand or incubator without penalty.  All outputs are new cells, Failure in the DNA Decrypter generates a Basic Gene. Combining any of theses cells with a potion of cell growth will revert them to regular cells. 
+Formulas used with a Potion of Cell Growth (PCG). These can be performed at a brewing stand or incubator without penalty.  All outputs are new cells with a high chance of success when placed in the DNA Decrypter. Failure in the DNA Decrypter generates a Basic Gene. Combining any of theses cells with a potion of cell growth will revert them to regular cells. 
 
 - PCG x 2 + Any Cell = 5 of same cell (Brewing stand)
 - PCG x 2 + Any Cell = 64 of same cell (low-temp incubator)
@@ -60,12 +60,13 @@ Formulas used with a Potion of Cell Growth (PCG). These can be performed at a br
 - PCG + Slime cell + Glowstone Dust = 50% chance for Photosynthesis
 
 ## Cell Mutation List
-Formulas used with a Potion of Cell Mutation (PCM).  All outputs are new cells. Failure in the DNA Decrypter generates a Mutated Basic Gene unless noted. Combining any of theses cells with a potion of cell growth will revert them to regular cells.  Output percentages assume incubator on low-temp with no overclockers.  Success with brewing stand or high-temp incubator is 3%. Adding overclockers (max 2) will reduce the success chance by 13% for each overclocker unless a chorus fruit is supplied during incubation.
+Formulas used with a Potion of Cell Mutation (PCM).  All outputs are new cells with a high chance of success when placed in the DNA Decrypter. Failure in the DNA Decrypter generates a Mutated Basic Gene unless noted. Combining any of theses cells with a potion of cell growth will revert them to regular cells.  Output percentages assume incubator on low-temp with no overclockers.  Success with brewing stand or high-temp incubator is 3%. Adding overclockers (max 2) will reduce the success chance by 13% for each overclocker unless a chorus fruit is supplied during incubation.
 
-- PCM + Bat cell + Feather = 75% Flight
-- PCM + Skeleton cell + Coal = 100% Wither Skeleton Cell
-- PCM + Wither Skeleton cell + Potion of Weakness = 100% Wither Cell
-- PCM + Bat cell + Notch apple = 50% Ender Dragon Cell vs Bat Cell with 100% Flight
+- PCM + Any cell + Sugar = 75% Basic Mutated Gene vs. Basic Gene
+- PCM + Bat/Parrot cell + Feather = 75% Flight
+- PCM + Skeleton cell + Coal = 75% Wither Skeleton Cell
+- PCM + Wither Skeleton cell + Potion of Weakness = 75% Wither Cell
+- PCM + Bat/Parrot cell + Notch apple = 50% Ender Dragon Cell vs Cell with 100% Flight
 - PCM + Dragon's Breath + Notch apple = 100% Ender Dragon Cell
 - PCM + Shulker/Zombie cell + Diamond = 50% Resistance II vs Resistance I
 - PCM + Bear cell + Diamond = 50% Strength II vs Strength I
