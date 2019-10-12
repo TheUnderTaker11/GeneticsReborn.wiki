@@ -83,17 +83,17 @@ Formulas used with a Potion of Cell Mutation (PCM).  All outputs are new cells w
 - PCM(Enderman cell) + Golden Apple = 50% More Hearts II vs More hearts I
 
 ## Virus list 
-Made with Bottles of Viral Agents (VBA). All outputs are splash potions
-- VBA + Poison Immunity Helix = Poison I
-- VBA + Wither Hit Helix = Poison II
-- VBA + Wither Proof Helix = Wither
-- VBA + Fall Damage/More Hearts Helix = Weakness II
-- VBA + Night vision Helix = Blindness
-- VBA + Speed/Flight Helix = Slowness IV
-- VBA + Emerald Heart Helix = Convert Villagers to Zombie
-- VBA + Scare Creeper Helix = Instant Death to Creepers (Green Death)
-- VBA + Resistance Helix = Instant Death to Golems (White Death)
-- VBA + Dragon Breath Helix = Instant Death to ALL (Black Death) (including players in creative)
+Made with Bottles of Viral Agents (BVA). All outputs are splash potions
+- BVA + Poison Immunity Helix = Poison I
+- BVA + Wither Hit Helix = Poison II
+- BVA + Wither Proof Helix = Wither
+- BVA + Fall Damage/More Hearts Helix = Weakness II
+- BVA + Night vision Helix = Blindness
+- BVA + Speed/Flight Helix = Slowness IV
+- BVA + Emerald Heart Helix = Convert Villagers to Zombie
+- BVA + Scare Creeper Helix = Instant Death to Creepers (Green Death)
+- BVA + Resistance Helix = Instant Death to Golems (White Death)
+- BVA + Dragon Breath Helix = Instant Death to ALL (Black Death) (including players in creative)
 
 ## Cure potion 
 Output is regular potion
