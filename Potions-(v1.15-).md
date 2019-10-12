@@ -31,8 +31,11 @@ The following new genes/traits are being added to support the potion update.  Mo
 - Speed II/III: Same as existing Speed I, but more
 - Meaty I: Allows a player to be sheared for pork chops, 
 - Meaty II: causes player to drop cooked pork chops
-- Invisibility: Like potion
+- Invisibility: Like the potion
 - More Hearts II: Adds 20 hearts, instead of 10
+- Scare Zombies: like Creepers
+- Scare Spiders: like Creepers
+- Scare Skeletons: like Creepers
 
 **NOTE: that the player MUST have the previous level trait in their blood before they can add the mutation.  Thus, you must have Speed I in your blood sample before you can add Speed II using the Plasmid Injector.**
 
@@ -71,8 +74,8 @@ Formulas used with a Potion of Cell Mutation (PCM).  All outputs are new cells w
 - PCM(Bat cell) + Dragon's Breath = 100% Ender Dragon Cell
 - PCM(Shulker/Zombie cell) + Diamond = 50% Resistance II vs Resistance I
 - PCM(Bear/Llama cell) + Diamond = 50% Strength II vs Strength I
-- PCM(Rabbit cell + Redstone = 50% Speed II vs. Speed I
-- PCM(Ocelot cell + Redstone = 50% Speed III vs. Speed II
+- PCM(Rabbit cell) + Redstone = 50% Speed II vs. Speed I
+- PCM(Ocelot cell) + Redstone = 50% Speed III vs. Speed II
 - PCM(Rabbit cell) + Diamond = 50% Luck I
 - PCM(Ender Dragon cell) + Redstone = 50% Regeneration II vs Regeneration I
 - PCM(Pig cell) + Blaze Powder = 50% Meaty II vs. Meaty I
