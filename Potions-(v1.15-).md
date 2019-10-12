@@ -37,61 +37,64 @@ The following new genes/traits are being added to support the potion update.  Mo
 **NOTE: that the player MUST have the previous level trait in their blood before they can add the mutation.  Thus, you must have Speed I in your blood sample before you can add Speed II using the Plasmid Injector.**
 
 ## Basic Potions 
-- Sugar + Basic Gene Helix + Redstone = Potion of Cell Growth x 6
-- Potion of Cell Growth + Fermented Spider Eye + Mundane Potion	= Potion of Mutation x 2 
-- Potion of Cell Growth + Potion of Mutation + Chorus Fruit = Bottle of Viral Agents x 2
+- Mundane Potion + Sugar = Substrate
+- Substrate + Basic Gene Helix = Potion of Cell Growth x 2
+- Potion of Cell Growth + Fermented Spider Eye = Potion of Mutation
+- Potion of Mutation + Chorus Fruit = Bottle of Viral Agents
 
 ## Cell Growth List
 Formulas used with a Potion of Cell Growth (PCG). These can be performed at a brewing stand or incubator without penalty.  All outputs are new cells with a high chance of success when placed in the DNA Decrypter. Failure in the DNA Decrypter generates a Basic Gene. Combining any of theses cells with a potion of cell growth will revert them to regular cells. 
 
-- PCG x 2 + Any Cell = 5 of same cell (Brewing stand)
-- PCG x 2 + Any Cell = 64 of same cell (low-temp incubator)
-- PCG + Blaze/magma cell + Glowstone Dust = 50% chance for Bioluminescence
-- PCG + Villager/Shulker cell + Emerald = 50% chance for Keep Inventory
-- PCG + Rabbit foot + Redstone = 50% chance for Speed
-- PCG + Iron Golem cell + Apple = 50% chance for More hearts
-- PCG + Chicken cell + Egg = 75% chance Lay Egg
-- PCG + Pig cell + Wheat = 75% Meaty
-- PCG + Enderman cell + Ender Pearl = 50% chance for Teleport
-- PCG + Enderman cell + Iron Ingot = 50% chance for Item Magnet
-- PCG + Enderman cell + Golden Apple = 50% chance for More hearts
-- PCG + Slime cell + Glowstone Dust = 50% chance for Photosynthesis
+- Substrate + Any Cell = 5 of same cell (Brewing stand)
+- Substrate + Any Cell = 64 of same cell (low-temp incubator)
+- PCG + Any Cell = Potion of Cell Growth(That Cell Type)
+- PCG(Blaze/magma cell) + Glowstone Dust = 50% Bioluminescence
+- PCG(Villager/Shulker cell) + Emerald = 50% Keep Inventory
+- PCG(Rabbit cell) + Redstone = 50% Speed
+- PCG(Iron Golem cell) + Apple = 50% More hearts
+- PCG(Chicken cell) + Egg = 75% Lay Egg
+- PCG(Pig cell) + Pork Chop = 75% Meaty
+- PCG(Enderman cell) + Ender Pearl = 50% Teleport
+- PCG(Enderman cell) + Iron Ingot = 50% Item Magnet
+- PCG(Enderman cell) + Golden Apple = 50% More hearts
+- PCG(Slime cell) + Glowstone Dust = 50% Photosynthesis
 
 ## Cell Mutation List
 Formulas used with a Potion of Cell Mutation (PCM).  All outputs are new cells with a high chance of success when placed in the DNA Decrypter. Failure in the DNA Decrypter generates a Mutated Basic Gene unless noted. Combining any of theses cells with a potion of cell growth will revert them to regular cells.  Output percentages assume incubator on low-temp with no overclockers.  Success with brewing stand or high-temp incubator is 3%. Adding overclockers (max 2) will reduce the success chance by 13% for each overclocker unless a chorus fruit is supplied during incubation.
 
-- PCM + Any cell + Sugar = 75% Basic Mutated Gene vs. Basic Gene
-- PCM + Bat/Parrot cell + Feather = 75% Flight
-- PCM + Skeleton cell + Coal = 75% Wither Skeleton Cell
-- PCM + Wither Skeleton cell + Potion of Weakness = 75% Wither Cell
-- PCM + Bat/Parrot cell + Notch apple = 50% Ender Dragon Cell vs Cell with 100% Flight
-- PCM + Dragon's Breath + Notch apple = 100% Ender Dragon Cell
-- PCM + Shulker/Zombie cell + Diamond = 50% Resistance II vs Resistance I
-- PCM + Bear cell + Diamond = 50% Strength II vs Strength I
-- PCM + Rabbit cell + Redstone = 50% Speed II vs. Speed I
-- PCM + Ocelot cell + Redstone = 50% Speed III vs. Speed II
-- PCM + Rabbit foot + Diamond = 50% Luck I
-- PCM + Ender Dragon cell + Redstone = 50% Regeneration II vs Regeneration I
-- PCM + Pig cell + Blaze Powder = 50% Meaty II vs. Meaty I
-- PCM + Skeleton/Bat cell + Eye of Ender = 50% Invisibility
-- PCM + Enderman cell+ Golden Apple = 50% More Hearts II vs More hearts I
+- PCM + Any Cell = Potion of Cell Mutation(That Cell Type)
+- PCM(Any cell) + Sugar = 75% Basic Mutated Gene vs. Basic Gene
+- PCM(Bat/Parrot cell) + Feather = 75% Flight
+- PCM(Skeleton cell) + Coal = 75% Wither Skeleton Cell
+- PCM(Wither Skeleton cell) + Potion of Weakness = 75% Wither Cell
+- PCM(Bat/Parrot cell) + Notch apple = 50% Ender Dragon Cell vs Cell with 100% Flight
+- PCM(Bat cell) + Dragon's Breath = 100% Ender Dragon Cell
+- PCM(Shulker/Zombie cell) + Diamond = 50% Resistance II vs Resistance I
+- PCM(Bear/Llama cell) + Diamond = 50% Strength II vs Strength I
+- PCM(Rabbit cell + Redstone = 50% Speed II vs. Speed I
+- PCM(Ocelot cell + Redstone = 50% Speed III vs. Speed II
+- PCM(Rabbit cell) + Diamond = 50% Luck I
+- PCM(Ender Dragon cell) + Redstone = 50% Regeneration II vs Regeneration I
+- PCM(Pig cell) + Blaze Powder = 50% Meaty II vs. Meaty I
+- PCM(Skeleton/Bat cell) + Eye of Ender = 50% Invisibility
+- PCM(Enderman cell) + Golden Apple = 50% More Hearts II vs More hearts I
 
 ## Virus list 
-Made with Two Bottles of Viral Agents (2VBA). All outputs are splash potions x 4
-- 2VBA + Poison Immunity Helix = Poison I
-- 2VBA + Wither Hit Helix = Poison II
-- 2VBA + Wither Proof Helix = Wither
-- 2VBA + Fall Damage/More Hearts Helix = Weakness II
-- 2VBA + Night vision Helix = Blindness
-- 2VBA + Speed/Flight Helix = Slowness IV
-- 2VBA + Emerald Heart Helix = Convert Villagers to Zombie
-- 2VBA + Scare Creeper Helix = Instant Death to Creepers (Green Death)
-- 2VBA + Resistance Helix = Instant Death to Golems (White Death)
-- 2VBA + Dragon Breath Helix = Instant Death to ALL (Black Death) (including players in creative)
+Made with Bottles of Viral Agents (VBA). All outputs are splash potions
+- VBA + Poison Immunity Helix = Poison I
+- VBA + Wither Hit Helix = Poison II
+- VBA + Wither Proof Helix = Wither
+- VBA + Fall Damage/More Hearts Helix = Weakness II
+- VBA + Night vision Helix = Blindness
+- VBA + Speed/Flight Helix = Slowness IV
+- VBA + Emerald Heart Helix = Convert Villagers to Zombie
+- VBA + Scare Creeper Helix = Instant Death to Creepers (Green Death)
+- VBA + Resistance Helix = Instant Death to Golems (White Death)
+- VBA + Dragon Breath Helix = Instant Death to ALL (Black Death) (including players in creative)
 
 ## Cure potion 
-Output is regular potion x 2
-- 2x Bottle of Viral Agents + Emerald Heart Helix = Cure
+Output is regular potion
+- VBA + Emerald Heart Helix = Cure
 
 ## Fun Facts
 - Using a Cure potion on a Zombie Villager with instantly cure it
