@@ -12,7 +12,8 @@ BONUS: An achievement path will be added to the mod as well...
 - When building a Plasmid for a mutation you cannot uses a Basic Gene Helix, you Must use a Basic Mutated Helix
 - All mutations will require 50 plasmid "points" instead of the standard 24.
 - In hard mode, Basic Mutated Helix are not useable for making Plasmids
-- **Bottle of Viral Agents:** Tier III potion, used as a base splash potion for the negative effects to be transferred to mobs (and players if set in config) Combining a DNA helix of a specific gene with two Viral Agents will give you 4 virus bottles that will create a powerful negative splash effect based on the original gene, these effects do not wear off until the entity dies.
+- **Bottle of Viral Agents:** Tier III potion, used as a base splash potion for the negative effects to be transferred to mobs (and players if set in config) 
+- Combining a DNA helix of a specific gene with two Viral Agents will give you 4 virus bottles that will create a powerful negative splash effect based on the original gene, these effects do not wear off until the entity dies.
 - **Cure potion:** Crafted with Viral Agents, removes all viral agents (negative effects) from players for those playing in a PVP environment.
 
 ## New Machine -- The Incubator
@@ -34,6 +35,7 @@ The following new genes/traits are being added to support the potion update.  Mo
 - Meaty II: causes player to drop cooked pork chops
 - Invisibility: Like potion
 - More Hearts II: Adds 20 hearts, instead of 10
+
 **NOTE: that the player MUST have the previous level trait in their blood before they can add the mutation.  Thus, you must have Speed I in your blood sample before you can add Speed II using the Plasmid Injector.**
 
 ## Basic Potions 
