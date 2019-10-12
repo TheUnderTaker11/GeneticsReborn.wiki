@@ -7,11 +7,12 @@ BONUS: An achievement path will be added to the mod as well...
 - Genes are now categorized as "Genes" and "Mutations" Mutations are over-powered versions of standard genes, or certain traits that are OP by their nature (Flight, Invisibility, etc)
 - **Potion of Cell Growth:** Tier I potion, used as a base potion for this mod it will by default generate more cells for the player. Combining any cell with two potions of cell growth will create more of that type of cell.
 - Combining cell with a potion of cell growth, a cell, and another item will create a cell with a high chance to give you a specific gene, this can reduce a lot of grind to get a specific gene, this can also grant you a gene that normally would be from a mod. Note that the change of receiving a basic gene also increases with this process.
-- **Potion of Mutation:** Tier II potion, used as a base potion for changing one cell to another, or to get a overpowered version of a gene. Combining cell with a potion of cell mutation and another item will create a cell with a possible chance for mutation. If the mutation fails, you will receive a Basic Mutated Helix, if the mutation succeeds, you will receive a specific mutated gene helix. 
+- **Potion of Mutation:** Tier II potion, used as a base potion for changing one cell to another, or to get a overpowered version of a gene. 
+- Combining cell with a potion of cell mutation and another item will create a cell with a possible chance for mutation. If the mutation fails, you will receive a Basic Mutated Helix, if the mutation succeeds, you will receive a specific mutated gene helix. 
 - When building a Plasmid for a mutation you cannot uses a Basic Gene Helix, you Must use a Basic Mutated Helix
 - All mutations will require 50 plasmid "points" instead of the standard 24.
 - In hard mode, Basic Mutated Helix are not useable for making Plasmids
-- **Bottle of Viral Agents: **Tier III potion, used as a base splash potion for the negative effects to be transferred to mobs (and players if set in config) Combining a DNA helix of a specific gene with two Viral Agents will give you 4 virus bottles that will create a powerful negative splash effect based on the original gene, these effects do not wear off until the entity dies.
+- **Bottle of Viral Agents:** Tier III potion, used as a base splash potion for the negative effects to be transferred to mobs (and players if set in config) Combining a DNA helix of a specific gene with two Viral Agents will give you 4 virus bottles that will create a powerful negative splash effect based on the original gene, these effects do not wear off until the entity dies.
 - **Cure potion:** Crafted with Viral Agents, removes all viral agents (negative effects) from players for those playing in a PVP environment.
 
 ## New Machine -- The Incubator
