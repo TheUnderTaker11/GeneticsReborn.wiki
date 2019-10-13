@@ -25,7 +25,7 @@ The following changes to existing genes will be performed:
 - Resistance II: Now considered a mutation
 - Flight cannot be gotten from mobs directly, it is now a mutation
 
-The following new genes/traits are being added to support the potion update.  Most are stronger versions of existing genes. 
+The following new genes/traits are being added.  Most are stronger versions of existing genes. Others are just new for fun...
 - Lay Eggs: Player will drop eggs every 2-4 minutes
 - Regeneration I/II: Like the Potion of the same name
 - Speed II/III: Same as existing Speed I, but more
@@ -36,6 +36,8 @@ The following new genes/traits are being added to support the potion update.  Mo
 - Scare Zombies: like Creepers
 - Scare Spiders: like Creepers
 - Scare Skeletons: like Creepers
+- No Hunger: Your hunger never drops below 1/2
+- Climb Walls: Everything is a ladder
 
 **NOTE: that the player MUST have the previous level trait in their blood before they can add the mutation.  Thus, you must have Speed I in your blood sample before you can add Speed II using the Plasmid Injector.**
 
@@ -61,6 +63,8 @@ Formulas used with a Potion of Cell Growth (PCG). These can be performed at a br
 - PCG(Enderman cell) + Iron Ingot = 50% Item Magnet
 - PCG(Enderman cell) + Golden Apple = 75% More hearts
 - PCG(Slime cell) + Glowstone Dust = 50% Photosynthesis
+- PCG(Creeper cell) + Spider Eye = 75% Scare Creeper
+- PCG(Skeleton cell) + Spider Eye = 75% Scare Skeleton
 
 ## Cell Mutation List
 Formulas used with a Potion of Cell Mutation (PCM).  All outputs are new cells with a high chance of success when placed in the DNA Decrypter. Failure in the DNA Decrypter generates a Mutated Basic Gene unless noted. Combining any of theses cells with a potion of cell growth will revert them to regular cells.  Output percentages assume incubator on low-temp with no overclockers.  Success with brewing stand or high-temp incubator is 3%. Adding overclockers (max 2) will reduce the success chance by 13% for each overclocker unless a chorus fruit is supplied during incubation.
@@ -77,6 +81,8 @@ Formulas used with a Potion of Cell Mutation (PCM).  All outputs are new cells w
 - PCM(Rabbit cell) + Redstone = 50% Speed II vs. Speed I
 - PCM(Ocelot cell) + Redstone = 50% Speed III vs. Speed II
 - PCM(Rabbit cell) + Diamond = 50% Luck I
+- PCM(Zombie cell) + Spider Eye = 75% Scare Zombie
+- PCM(Spider cell) + Spider Eye = 75% Scare Spider
 - PCM(Ender Dragon cell) + Redstone = 50% Regeneration II vs Regeneration I
 - PCM(Pig cell) + Blaze Powder = 50% Meaty II vs. Meaty I
 - PCM(Skeleton/Bat cell) + Eye of Ender = 50% Invisibility
