@@ -96,18 +96,18 @@ Formulas used with a Potion of Cell Mutation (PCM).  All outputs are new cells w
 ## Virus list 
 Made with Bottles of Viral Agents (BVA). All outputs are splash potions
 - BVA + Poison Immunity Helix = Poison II
-- BVA + Wither Hit Helix = Poison IV
+- BVA + Absorbtion/Wither Hit Helix = Poison IV
 - BVA + Wither Proof Helix = Wither II
 - BVA + Strength Helix = Weakness
 - BVA + Night vision Helix = Blindness
 - BVA + Speed I Helix = Slowness I
 - BVA + Speed II Helix = Slowness IV
 - BVA + Speed III/Flight Helix = Slowness VI
-- BVA + Milky/Lay Egg Helix = Nausea
-- BVA + Eat Grass/Meaty Helix = Hunger
+- BVA + Milky/Meaty/Lay Egg Helix = Nausea
+- BVA + No Hunger Helix = Hunger
 - BVA + Fire Proof Helix = Flambe
 - BVA + Luck Helix = Bad Luck
-- BVA + No Fall Damage Helix = Mining Fatigue
+- BVA + Haste Helix = Mining Fatigue
 - BVA + Emerald Heart Helix = Convert Villagers to Zombie
 - BVA + Scare Creeper Helix = Instant Death to Creepers (Green Death)
 - BVA + Scare Zombie/Skeleton Helix = Instant Death to Undead(Un-Death)
