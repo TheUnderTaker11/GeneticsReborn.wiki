@@ -1,4 +1,4 @@
-Starting in v1.15 mutations are introduced to add an extra layer of OP-ness to the mod, and an extra layer of grinding... Mutations start with the brewing of several potions in your newly created genetic lab.
+Release you inner Mad Scientist... Starting in v1.15 mutations are introduced to add an extra layer of OP-ness to the mod, and an extra layer of grinding... Mutations start with the brewing of several potions in your newly created genetic lab.
 
 ## Potion Basics
 - All combinations are preformed in a Brewing Stand or the new Incubator.
@@ -117,6 +117,11 @@ Made with Bottles of Viral Agents (BVA). All outputs are splash potions
 - BVA + Resistance II Helix = Instant Death to Hostile Mobs (White Death)
 - BVA + Dragon Breath Helix = Instant Death to ALL (Black Death) 
 
+## New Block - Airborne Dispersal Device (ADA)
+Release you inner Bond-villain... This block comes in two forms: standard and secured.  Both blocks have one slot and will accept a BVA.  Anything that destroys the block when the BVA is inside will release the BVA into the air as if it has been thrown, to prevent this from happening, remove the BVA from the slot before destroying the block.  A redstone signal > 8 will cause the block to break. The ADA doubles the standard area of effect for all BVA.  
+
+The secure ADA is an upgraded version, it requires a one-time charge of 1000FE and has a count down timer and four slots used as a key.  After setting the timer to the desired count-down, add 1-4 items to the key slots and click "Lock" The time will begin to count down and at 0 the block will break.  To gain access to the BVA and remove it, you must re-insert the same items in the same order as was done to lock the device.  Note that this will not stop the count down, only unlock the box, remove the BVA to stop the count down.
+
 ## Cure potion 
 Output is regular potion
 - VBA + Emerald Heart Helix = Cure
@@ -128,4 +133,5 @@ Output is regular potion
 - throwing a PCM on grass will create Cursed Earth if the Extra Utilities mod is found
 - An achievement path has been added to the mod
 - Virus Potions will stack.  
+- Throwing a VBA into water will infect the water with virus in a 16 block radius. (Future feature)
 - Placing any splash potion in a crafting table will create a stackable version
