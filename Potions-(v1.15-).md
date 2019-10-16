@@ -38,6 +38,9 @@ The following new genes/traits are being added.  Most are stronger versions of e
 - Scare Skeletons: like Creepers
 - No Hunger: Your hunger never drops below 1/2
 - Climb Walls: Everything is a ladder
+- Absorbtion I/IV
+- Haste I/II
+- Efficiency I/IV: Like the enchantment, but applies to every tool
 
 **NOTE: that the player MUST have the previous level trait in their blood before they can add the mutation.  Thus, you must have Speed I in your blood sample before you can add Speed II using the Plasmid Injector.**
 
@@ -81,6 +84,8 @@ Formulas used with a Potion of Cell Mutation (PCM).  All outputs are new cells w
 - PCM(Rabbit cell) + Redstone = 50% Speed II vs. Speed I
 - PCM(Ocelot cell) + Redstone = 50% Speed III vs. Speed II
 - PCM(Rabbit cell) + Diamond = 50% Luck I
+- PCM(Rabbit cell) + Iron Ingot = 50% Haste II vs. Haste I
+- PCM(Silverfish cell) + Redstone = 50% Efficiency IV vs. Efficiency I
 - PCM(Zombie cell) + Spider Eye = 75% Scare Zombie
 - PCM(Spider cell) + Spider Eye = 75% Scare Spider
 - PCM(Ender Dragon cell) + Redstone = 50% Regeneration II vs Regeneration I
@@ -90,12 +95,19 @@ Formulas used with a Potion of Cell Mutation (PCM).  All outputs are new cells w
 
 ## Virus list 
 Made with Bottles of Viral Agents (BVA). All outputs are splash potions
-- BVA + Poison Immunity Helix = Poison I
-- BVA + Wither Hit Helix = Poison II
-- BVA + Wither Proof Helix = Wither
-- BVA + Fall Damage/More Hearts Helix = Weakness II
+- BVA + Poison Immunity Helix = Poison II
+- BVA + Wither Hit Helix = Poison IV
+- BVA + Wither Proof Helix = Wither II
+- BVA + Strength Helix = Weakness
 - BVA + Night vision Helix = Blindness
-- BVA + Speed/Flight Helix = Slowness IV
+- BVA + Speed I Helix = Slowness I
+- BVA + Speed II Helix = Slowness IV
+- BVA + Speed III/Flight Helix = Slowness VI
+- BVA + Milky/Lay Egg Helix = Nausea
+- BVA + Eat Grass/Meaty Helix = Hunger
+- BVA + Fire Proof Helix = Flambe
+- BVA + Luck Helix = Bad Luck
+- BVA + No Fall Damage Helix = Mining Fatigue
 - BVA + Emerald Heart Helix = Convert Villagers to Zombie
 - BVA + Scare Creeper Helix = Instant Death to Creepers (Green Death)
 - BVA + Scare Zombie/Skeleton Helix = Instant Death to Undead(Un-Death)
