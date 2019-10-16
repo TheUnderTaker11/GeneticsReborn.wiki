@@ -1,4 +1,4 @@
-Starting in v1.15 potions are introduced to add an extra layer of OP-ness to the mod, and an extra layer of grinding...
+Starting in v1.15 mutations are introduced to add an extra layer of OP-ness to the mod, and an extra layer of grinding... Mutations start with the brewing of several potions in your newly created genetic lab.
 
 ## Potion Basics
 - All combinations are preformed in a Brewing Stand or the new Incubator.
@@ -25,22 +25,24 @@ The following changes to existing genes will be performed:
 - Resistance II: Now considered a mutation
 - Flight cannot be gotten from mobs directly, it is now a mutation
 
-The following new genes/traits are being added.  Most are stronger versions of existing genes. Others are just new for fun...
+The following new genes/mutations are being added.  Most are stronger versions of existing genes. Others are just new for fun. Mutations are in bold.
 - Lay Eggs: Player will drop eggs every 2-4 minutes
-- Regeneration I/II: Like the Potion of the same name
-- Speed II/III: Same as existing Speed I, but more
-- Meaty I: Allows a player to be sheared for pork chops, 
-- Meaty II: causes player to drop cooked pork chops
-- Invisibility: Like the potion
-- More Hearts II: Adds 20 hearts, instead of 10
-- Scare Zombies: like Creepers
-- Scare Spiders: like Creepers
-- Scare Skeletons: like Creepers
 - No Hunger: Your hunger never drops below 1/2
 - Climb Walls: Everything is a ladder
-- Absorbtion I/IV
-- Haste I/II
-- Efficiency I/IV: Like the enchantment, but applies to every tool
+- Scare Skeletons: like Creepers
+- Regeneration I/**II**: Like the Potion of the same name
+- **Speed II/III**: Same as existing Speed I, but more
+- Meaty I: Allows a player to be sheared for pork chops, 
+- **Meaty II**: causes player to drop cooked pork chops
+- **Invisibility**: Like the potion
+- **More Hearts II**: Adds 20 hearts, instead of 10
+- **Scare Zombies**: like Creepers
+- **Scare Spiders**: like Creepers
+- Absorbtion I/**IV**
+- Haste I/**II**
+- Efficiency I/**IV**: Like the enchantment, but applies to every tool
+- **Flight**: is not considered a mutation
+- **Luck**: Like the potion
 
 **NOTE: that the player MUST have the previous level trait in their blood before they can add the mutation.  Thus, you must have Speed I in your blood sample before you can add Speed II using the Plasmid Injector.**
 
