@@ -38,7 +38,6 @@ The following new genes/mutations are being added.  Most are stronger versions o
 - **More Hearts II**: Adds 20 hearts, instead of 10
 - **Scare Zombies**: like Creepers
 - **Scare Spiders**: like Creepers
-- Absorbtion I/**IV**
 - Haste I/**II**
 - Efficiency I/**IV**: Like the enchantment, but applies to every tool
 - **Flight**: is not considered a mutation
