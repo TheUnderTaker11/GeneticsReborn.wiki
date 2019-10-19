@@ -116,7 +116,7 @@ Made with Bottles of Viral Agents (BVA). All outputs are splash potions
 - BVA + Resistance II Helix = Instant Death to Hostile Mobs (White Death)
 - BVA + Dragon Breath Helix = Instant Death to ALL (Black Death) 
 
-## New Block - Airborne Dispersal Device (ADA)
+## New Block - Airborne Dispersal Device (ADD)
 Release you inner Bond-villain... This block comes in two forms: standard and secured.  Both blocks have one slot and will accept a BVA.  Anything that destroys the block when the BVA is inside will release the BVA into the air as if it has been thrown, to prevent this from happening, remove the BVA from the slot before destroying the block.  A redstone signal > 8 will cause the block to break. The ADA doubles the standard area of effect for all BVA.  
 
 The secure ADA is an upgraded version, it requires a one-time charge of 1000FE and has a count down timer and four slots used as a key.  After setting the timer to the desired count-down, add 1-4 items to the key slots and click "Lock" The time will begin to count down and at 0 the block will break.  To gain access to the BVA and remove it, you must re-insert the same items in the same order as was done to lock the device.  Note that this will not stop the count down, only unlock the box, remove the BVA to stop the count down.
