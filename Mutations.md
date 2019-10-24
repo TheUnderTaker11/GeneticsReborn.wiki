@@ -40,8 +40,10 @@ The following new genes/mutations are being added.  Most are stronger versions o
 - **Scare Spiders**: like Creepers
 - Haste I/**II**
 - Efficiency I/**IV**: Like the enchantment, but applies to every tool
-- **Flight**: is not considered a mutation
+- **Flight**: is now considered a mutation
 - **Luck**: Like the potion
+- **Thorns**: Like the Thorns enchantment on armor, more powerful, but only works with no armor or leather armor
+- Claws I/**II**: Causes Bleed effect, long lasting and powerful, only triggers if hit with bare hand. 
 
 **NOTE: that the player MUST have the previous level trait in their blood before they can add the mutation.  Thus, you must have Speed I in your blood sample before you can add Speed II using the Plasmid Injector.**
 
@@ -69,6 +71,8 @@ Formulas used with a Potion of Cell Growth (PCG). These can be performed at a br
 - PCG(Slime cell) + Glowstone Dust = 50% Photosynthesis
 - PCG(Creeper cell) + Spider Eye = 75% Scare Creeper
 - PCG(Skeleton cell) + Spider Eye = 75% Scare Skeleton
+- PCG(Bear cell) + Bone = 75% Claws
+
 
 ## Cell Mutation List
 Formulas used with a Potion of Cell Mutation (PCM).  All outputs are new cells with a high chance of success when placed in the DNA Decrypter. Failure in the DNA Decrypter generates a Mutated Basic Gene unless noted. Combining any of theses cells with a potion of cell growth will revert them to regular cells.  Output percentages assume incubator on low-temp with no overclockers.  Success with brewing stand or high-temp incubator is 3%. Adding overclockers (max 2) will reduce the success chance by 13% for each overclocker unless a chorus fruit is supplied during incubation.
@@ -81,10 +85,11 @@ Formulas used with a Potion of Cell Mutation (PCM).  All outputs are new cells w
 - PCM(Bat/Parrot cell) + Notch apple = 50% Ender Dragon Cell vs Cell with 100% Flight
 - PCM(Bat cell) + Dragon's Breath = 100% Ender Dragon Cell
 - PCM(Shulker/Zombie cell) + Diamond = 50% Resistance II vs Resistance I
-- PCM(Bear/Llama cell) + Diamond = 50% Strength II vs Strength I
+- PCM(Bear/Llama cell) + Emerald = 50% Strength II vs Strength I
+- PCM(Bear/Llama cell) + Diamond = 50% Claws II vs Claws I
 - PCM(Rabbit cell) + Redstone = 50% Speed II vs. Speed I
 - PCM(Ocelot cell) + Redstone = 50% Speed III vs. Speed II
-- PCM(Rabbit cell) + Diamond = 50% Luck I
+- PCM(Rabbit cell) + Emerald = 50% Luck I
 - PCM(Rabbit cell) + Iron Ingot = 50% Haste II vs. Haste I
 - PCM(Silverfish cell) + Redstone = 50% Efficiency IV vs. Efficiency I
 - PCM(Zombie cell) + Spider Eye = 75% Scare Zombie
