@@ -48,7 +48,7 @@ The following new genes/mutations are being added.  Most are stronger versions o
 **NOTE: that the player MUST have the previous level trait in their blood before they can add the mutation.  Thus, you must have Speed I in your blood sample before you can add Speed II using the Plasmid Injector.**
 
 ## Basic Potions 
-- Mundane Potion + Sugar = Substrate
+- Water Bottle + Organic Matter = Substrate
 - Substrate + Basic Gene Helix = Potion of Cell Growth
 - Potion of Cell Growth + Fermented Spider Eye = Potion of Mutation
 - Potion of Mutation + Chorus Fruit = Bottle of Viral Agents
@@ -136,6 +136,5 @@ Output is regular potion
 - Throwing a PCG on grass/dirt or crops works like super-bone-meal
 - throwing a PCM on grass will create Cursed Earth if the Extra Utilities mod is found
 - An achievement path has been added to the mod
-- Virus Potions will stack.  
 - Throwing a VBA into water will infect the water with virus in a 16 block radius. (Future feature)
-- Placing any splash potion in a crafting table will create a stackable version
+- Regular (non-splash, non-lingering) potions will stack
