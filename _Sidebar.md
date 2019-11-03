@@ -4,6 +4,8 @@
   * [Cloning](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Cloning)
   * [Hard Mode](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Hard-Mode)
 * [Genes List](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Genes-List)
+* [Commands](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Commands)
+* [Mutations](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Mutations)
 * Items
   * [Scrapers](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Scrapers)
   * [Glass Syringe](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Glass-Syringe)
@@ -22,3 +24,5 @@
   * [Plasmid Injector](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Plasmid-Injector)
   * [Cloning Machine](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Cloning-Machine)
   * [Anti Field Block](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Anti-Field-Block)
+  * [Incubator](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Incubator)
+  * [Air Dispersal Device](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Air-Dispersal)
