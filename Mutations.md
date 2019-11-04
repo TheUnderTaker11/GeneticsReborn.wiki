@@ -41,8 +41,9 @@ When building a Plasmid for a mutation you cannot uses a Basic Gene Helix, you M
 - PCG(Skeleton cell) + Spider Eye = 75% Scare Skeleton
 - PCG(Bear cell) + Bone = 75% Claws
 
-
 ## Cell Mutation List
+**NOTE: that the player MUST have the previous level gene in their blood before they can add the mutation.  Thus, you must have Speed I in your blood sample before you can add Speed II using the Plasmid Injector.**
+
 - PCM + Any Cell = Potion of Cell Mutation(That Cell Type)
 - PCM(Any cell) + Sugar = 75% Basic Mutated Gene vs. Basic Gene
 - PCM(Bat/Parrot cell) + Feather = 75% Flight
