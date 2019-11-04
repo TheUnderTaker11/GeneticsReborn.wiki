@@ -40,7 +40,7 @@ Genes with a * can be  given to other entities besides the player. (If you are h
 - [Haste](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Haste)
 - [Efficiency](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Efficiency)
 - [Climb Walls](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Climb-Walls)
-- [Mob Sight](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Mob Sight)
+- [Mob Sight](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Mob-Sight)
 - [Regeneration](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Regeneration)
 
 ## Modded Genes
