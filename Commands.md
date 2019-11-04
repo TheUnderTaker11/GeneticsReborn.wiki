@@ -5,7 +5,7 @@ Syntax: /gene add [player] [all | <gene...>]
 
 This command adds all genes, or the specific list of genes to the player specified.  Use @p to represent the player executing the command, or the player interacting with a command block.
 
-## Add
+## Remove
 Syntax: /gene remove [player] [all | <gene...>]
 
 This command removes all genes, or the specific list of genes from the player specified.  Use @p to represent the player executing the command, or the player interacting with a command block.
