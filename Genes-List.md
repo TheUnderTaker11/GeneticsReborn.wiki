@@ -32,16 +32,18 @@ Genes with a * can be  given to other entities besides the player. (If you are h
 - [Wither hit](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Wither-Hit)
 - [Wither resistance](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Wither-Resistance)*
 - [XP Attraction Field](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/XP-Attraction-Field)
-- [Scare Skeletons](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Scare-Skeletons)
+
+Added in v1.15
+- [Claws](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Claws)
+- [Climb Walls](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Climb-Walls)
+- [Efficiency](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Efficiency)
+- [Haste](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Haste)
 - [Lay Egg](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Lay-Egg)
 - [Meaty](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Meaty)
-- [No Hunger](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/No-Hunger)
-- [Claws](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Claws)
-- [Haste](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Haste)
-- [Efficiency](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Efficiency)
-- [Climb Walls](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Climb-Walls)
 - [Mob Sight](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Mob-Sight)
+- [No Hunger](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/No-Hunger)
 - [Regeneration](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Regeneration)
+- [Scare Skeletons](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Scare-Skeletons)
 
 ## Modded Genes
 These are Genes gotten from mobs/animals in other mods
