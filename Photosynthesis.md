@@ -8,4 +8,4 @@ Dropped by: Nature Guardian(Ars Magica), Dryad(Ars Magica, Grimoire Of Gaia).
 
 Photosynthesis can now be gotten by mutation.
 
-This gene can be mutated into Thorns.  With the thorns gene, you will go significant thorns damage to any attacker.  Thorns damage will not apply if you are wearing a chest plate, except for leather.
+This gene can be mutated into Thorns.  With the thorns gene, you will do significant thorns damage to any attacker.  Thorns damage will not apply if you are wearing a chest plate, except for leather.
