@@ -87,11 +87,11 @@ When building a Plasmid for a mutation you cannot uses a Basic Gene Helix, you M
 - BVA + Dragon Breath Helix = Instant Death to ALL (Black Death) 
 
 ## The Cure
-Output is regular potion, but it can e converted to a splash potion using gunpowder
+Output is regular potion, but it can be converted to a splash potion using gunpowder
 - BVA + Emerald Heart Helix = The Cure
 
 ## Fun Facts
-(Because you ready all the way to the bottom)
+(Because you read all the way to the bottom)
 - Using a Cure potion on a Zombie Villager with instantly convert it into a villager
 - Throwing a PCG on grass/dirt or crops works like super-bone-meal
 - throwing a PCM on grass will create Cursed Earth if the Extra Utilities mod is installed
