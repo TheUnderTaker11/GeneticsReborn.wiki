@@ -10,4 +10,4 @@ Syntax: /gene remove [player] [all | <gene...>]
 
 This command removes all genes, or the specific list of genes from the player specified.  Use @p to represent the player executing the command, or the player interacting with a command block.
 
-**NOTE** The gene name must be the Enumerated name found in the code.  For a list of the gene code-names, [https://github.com/TheUnderTaker11/GeneticsReborn/blob/1.12.2/src/main/java/com/theundertaker11/geneticsreborn/api/capability/genes/EnumGenes.java](Click Here)
+**NOTE** The gene name must be the Enumerated name found in the code.  For a list of the gene code-names, [Click Here](https://github.com/TheUnderTaker11/GeneticsReborn/blob/1.12.2/src/main/java/com/theundertaker11/geneticsreborn/api/capability/genes/EnumGenes.java)
