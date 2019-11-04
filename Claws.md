@@ -4,4 +4,4 @@ Dropped by: Polar Bear
 
 ## Mutation
 
-Claws II does bleed damage to your enemy twice as fast.
+This gene can be mutated to Claws II.  Claws II does bleed damage to your enemy twice as fast.
