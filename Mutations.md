@@ -64,7 +64,7 @@ When building a Plasmid for a mutation you cannot uses a Basic Gene Helix, you M
 
 ## Virus list 
 - BVA + Poison Immunity Helix = Poison II
-- BVA + Absorbtion/Wither Hit Helix = Poison IV
+- BVA + Wither Hit Helix = Poison IV
 - BVA + Wither Proof Helix = Wither II
 - BVA + Strength Helix = Weakness
 - BVA + Night vision Helix = Blindness
@@ -80,8 +80,13 @@ When building a Plasmid for a mutation you cannot uses a Basic Gene Helix, you M
 - BVA + Scare Creeper Helix = Instant Death to Creepers (Green Death)
 - BVA + Scare Zombie/Skeleton Helix = Instant Death to Undead (Un-Death)
 - BVA + Resistance Helix = Instant Death to Passive Mobs (White Death)
-- BVA + Resistance II Helix = Instant Death to Hostile Mobs (White Death)
-- BVA + Dragon Breath Helix = Instant Death to ALL (Black Death) 
+- BVA + Dragon Breath Helix = Instant Death to Hostile Mobs (White Death)
+- BVA + Glass Syringe with all negative genes = Death to ALL (Black Death) 
+
+## The Black Death
+The Black death is VERY deadly, bypassing most life-saving devices (creative, totems, etc).  For PVP balance, there is a configuration flag to disable this virus.  It is also very difficult to achieve, needing all of the strongest negative genes in a single syringe.  The potion will remove half of an entities health every 2 seconds. Once the entity is at 1 health (1/2 heart) they will be killed.  This will give a player about 10 seconds to cure themselves, longer if they have a totem or other life-saving device (SLIMY gene will work once, giving the player an extra 10 seconds).
+
+**However**, There is an even more deadly potion... one that will Instantly kill anything, for good, no exceptions.  Known as the "Void Death" it can only be created by surrounding the Potion of Black Death with the rare and costly Crystal Matrix from Avaritia.
 
 ## The Cure
 Output is regular potion, but it can be converted to a splash potion using gunpowder
