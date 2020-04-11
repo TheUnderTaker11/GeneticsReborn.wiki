@@ -17,12 +17,16 @@ When building a Plasmid for a mutation you cannot uses a Basic Gene Helix, you M
 
 ## Basic Potions 
 - Mudane Potion + Organic Matter = Substrate
-- Substrate + Basic Gene Helix = Potion of Cell Growth
-- Potion of Cell Growth + Fermented Spider Eye = Potion of Mutation
-- Potion of Mutation + Chorus Fruit = Bottle of Viral Agents
+- Substrate + Basic Gene Helix = Potion of Cell Growth (PCG)
+- Potion of Cell Growth + Fermented Spider Eye = Potion of Mutation (PCM)
+- Potion of Mutation + Chorus Fruit = Bottle of Viral Agents (BVA)
+
+Some notes on these potions to avoid confusion:
+- The "Basic Gene Helix" needed for a PCG is a DNAHelix that has "Gene Type: Basic Gene" in it's tooltip, it cannot be gene type "Unknown", it cannot gene type "Speed" or any other specific gene. It cannot be a mutated gene.
+- To make a Bottle of Viral Agent the Chorus Fruit must be in the ingredient slot, not the fuel slot.  Chorus Fruit is not needed as fuel for BVAs.
 
 ## Substrate List
-- Substrate + Any Cell = 3 of same cell (Brewing stand)
+- Substrate + Any Cell = 3 of same cell (Brewing stand, high-temp incubator)
 - Substrate + Any Cell = 18 of same cell (low-temp incubator)
 
 ## Cell Growth List
