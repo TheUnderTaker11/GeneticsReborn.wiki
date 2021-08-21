@@ -1,6 +1,6 @@
 This is going to overall be very similar to the original process, but there are a few changes.      
 
-You may also find [this user made guide to be a useful overview](https://docs.google.com/document/d/1bjgiJR-ysHUePRGbnhvT_p2ke9DN72GeS4ZuVpRc0aE/edit), made by Dartis on Discord      
+You may also find [this user-made guide to be a useful overview](https://docs.google.com/document/d/1bjgiJR-ysHUePRGbnhvT_p2ke9DN72GeS4ZuVpRc0aE/edit), made by Dartis on Discord      
 
 ## Getting Genes
 ### NOTE: You will want powergen from other RF generating mods such as [Ender IO](https://minecraft.curseforge.com/projects/ender-io), [Extra Utilities](https://minecraft.curseforge.com/projects/extra-utilities), [Extreme Reactors](https://minecraft.curseforge.com/projects/extreme-reactors), etc. etc.
